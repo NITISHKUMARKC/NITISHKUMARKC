@@ -12,6 +12,12 @@
 
 </div>
 
+--- ## ⚡ Inside the Machine
+
+<div align="center">
+<img src="assets/cpu.svg" width="100%" alt="Animated CPU showing the fetch, decode, execute and write back cycle"/>
+</div>
+
 ---
 
 ## 👨‍💻 About Me
