@@ -1,98 +1,124 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2E9EF7,100:2CD9FF&height=220&section=header&text=Nitish%20Kumar%20KC&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=20&animation=fadeIn" alt="Nitish Kumar KC Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:155EAA,100:22D3EE&height=230&section=header&text=NITISH%20KUMAR%20KC&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Engineering%20Student%20%7C%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Nitish Kumar KC, Computer Engineering student and developer"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1200&color=2E9EF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Nitish+Kumar+KC;Computer+Engineering+Student;Building+with+code+and+curiosity;Currently+exploring+AI+%2F+ML" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Nitish+Kumar+KC;Exploring+AI%2C+ML+and+Data+Science;Learning+how+computer+systems+work;Learn.+Build.+Experiment.+Improve." alt="Typing introduction"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=NitishKumarKC&label=Profile+Views&color=2E9EF7&style=flat-square" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/NitishKumarKC?label=Followers&style=flat-square&color=2E9EF7" alt="followers"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/nitish-kumar-kc-9784bb34a" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/NitishKumarKC" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<a href="https://www.linkedin.com/in/nitish-kumar-kc-9784bb34a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/NitishKumarKC?tab=followers"><img src="https://img.shields.io/github/followers/NitishKumarKC?label=Followers&style=for-the-badge&color=155EAA&logo=github" alt="GitHub followers"/></a>
+<img src="https://komarev.com/ghpvc/?username=NitishKumarKC&label=PROFILE%20VIEWS&color=22D3EE&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
-<br/>
+---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Computer Engineering student who enjoys the process of turning ideas into working software — from the first messy prototype to something clean enough to be proud of. Most of my time goes into strengthening my fundamentals, building small projects to test what I've learned, and picking apart new technologies to understand how they actually work. Right now, that curiosity is pointed at AI and machine learning.
+I'm a Computer Engineering student at **Everest Engineering College**, affiliated with **Pokhara University, Nepal**.
 
-<br/>
+I like understanding how technology works beneath the surface and turning theory into practical solutions. I learn by experimenting, understanding concepts deeply and steadily improving my engineering skills.
 
-## Tech Stack
+**Interests:** AI and Machine Learning · Data Science and NLP · Software Development · Algorithms and Data Structures · Computer Systems and Linux · Emerging Technologies
 
-**Languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" alt="Languages"/>
-</p>
+---
 
-**Development**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,vscode,pycharm&theme=dark" alt="Development"/>
-</p>
+## 🛠️ Tech Stack
 
-**Database**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database"/>
-</p>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" height="40" alt="C, C++, Java, Python"/> |
+| **Web** | <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="40" alt="HTML, CSS, JavaScript"/> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="40" alt="TensorFlow"/> |
+| **Database and Tools** | <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,pycharm&theme=dark" height="40" alt="MySQL, Git, GitHub, Linux, VS Code, PyCharm"/> |
 
-**Tools & Platform**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Tools"/>
-</p>
+---
 
-<br/>
+## 🎯 Current Focus
 
-## Currently Exploring
+<table>
+<tr>
+<td width="50%">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,tensorflow&theme=dark" alt="AI/ML"/>
-</p>
+### 🤖 Artificial Intelligence
+Machine learning algorithms, NLP, text processing and model evaluation.
 
-Working through the fundamentals of artificial intelligence and machine learning — the math underneath, the common model architectures, and how to apply them to problems worth solving.
+</td>
+<td width="50%">
 
-<br/>
+### 📊 Data Science
+Python, NumPy, Pandas, data analysis and visualization.
 
-## Developer Journey
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-Started with the fundamentals in C and C++ during coursework, moved into Java and Python for personal projects, and picked up web basics (HTML/CSS) and MySQL along the way. Git and GitHub became part of the workflow early on, and Linux has become my preferred environment for getting real work done. The current chapter is about going deeper into AI/ML and getting more comfortable shipping complete projects, not just finished exercises.
+### ⚙️ Software Engineering
+Programming practices, software architecture, documentation and testing.
 
-<br/>
+</td>
+<td width="50%">
 
-## Current Goals
+### 🖥️ Computer Systems
+Linux, operating systems, networking and core engineering concepts.
 
-- Strengthen my grasp of AI/ML fundamentals through hands-on projects
-- Contribute to open-source repositories, even in small ways
-- Build and ship at least one project I'd be comfortable putting in front of others
-- Keep sharpening the fundamentals that make everything else easier
+</td>
+</tr>
+</table>
 
-<br/>
+---
 
-## Developer Philosophy
+## 🧭 Developer Journey
 
-> *"Understand it before you use it. Build it before you claim it."*
+| Stage | What I worked on |
+| :--- | :--- |
+| **1. Foundations** | Programming fundamentals in C and C++ |
+| **2. Languages** | Java and Python |
+| **3. Exploration** | Web development, databases and Linux |
+| **4. Today** | Strengthening my technical foundation and development skills |
 
-<br/>
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="contribution snake"/>
+<img src="https://github-stats-extended.vercel.app/api?username=NitishKumarKC&show_icons=true&hide_border=true&bg_color=080D18&title_color=22D3EE&icon_color=2E9EF7&text_color=F8FAFC" width="49%" alt="GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NitishKumarKC&layout=compact&hide_border=true&bg_color=080D18&title_color=22D3EE&text_color=F8FAFC" width="49%" alt="Most used languages"/>
 
-<br/>
+<img src="https://streak-stats.demolab.com?user=NitishKumarKC&hide_border=true&background=080D18&ring=22D3EE&fire=2E9EF7&currStreakLabel=22D3EE&sideLabels=F8FAFC&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=9FB3CC" width="70%" alt="GitHub contribution streak"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CD9FF,100:0F2027&height=100&section=footer" alt="footer"/>
+</div>
 
-**Thanks for stopping by.**
+---
+
+## 🚀 Goals
+
+- Build a stronger foundation in AI, ML and Data Science
+- Sharpen problem-solving and algorithmic thinking
+- Develop solid software engineering fundamentals
+- Explore open-source technologies and collaboration
+- Understand system architecture and implementation
+- Improve technical communication and documentation
+- Keep a continuous learning mindset
+
+> *Understand the problem. Learn the fundamentals. Build with purpose. Improve continuously.*
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always happy to connect with developers, engineering students and technology enthusiasts.
+
+<a href="https://github.com/NitishKumarKC"><img src="https://img.shields.io/badge/GitHub-NitishKumarKC-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nitish-kumar-kc-9784bb34a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:080D18&height=110&section=footer" width="100%" alt="Footer"/>
+
+**Keep learning. Keep building. Keep exploring.**
 
 </div>
