@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Engineering student at **Everest Engineering College**, affiliated with **Pokhara University, Nepal**.
+I'm a Computer Engineering student. 
 
 I like understanding how technology works beneath the surface and turning theory into practical solutions. I learn by experimenting, understanding concepts deeply and steadily improving my engineering skills.
 
@@ -39,54 +39,6 @@ I like understanding how technology works beneath the surface and turning theory
 | **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="40" alt="TensorFlow"/> |
 | **Database and Tools** | <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,pycharm&theme=dark" height="40" alt="MySQL, Git, GitHub, Linux, VS Code, PyCharm"/> |
 
----
-
-## 🎯 Current Focus
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 Artificial Intelligence
-Machine learning algorithms, NLP, text processing and model evaluation.
-
-</td>
-<td width="50%">
-
-### 📊 Data Science
-Python, NumPy, Pandas, data analysis and visualization.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ⚙️ Software Engineering
-Programming practices, software architecture, documentation and testing.
-
-</td>
-<td width="50%">
-
-### 🖥️ Computer Systems
-Linux, operating systems, networking and core engineering concepts.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧭 Developer Journey
-
-| Stage | What I worked on |
-| :--- | :--- |
-| **1. Foundations** | Programming fundamentals in C and C++ |
-| **2. Languages** | Java and Python |
-| **3. Exploration** | Web development, databases and Linux |
-| **4. Today** | Strengthening my technical foundation and development skills |
-
----
-
 ## 📈 GitHub Activity
 
 <div align="center">
@@ -97,20 +49,6 @@ Linux, operating systems, networking and core engineering concepts.
 <img src="https://streak-stats.demolab.com?user=NitishKumarKC&hide_border=true&background=080D18&ring=22D3EE&fire=2E9EF7&currStreakLabel=22D3EE&sideLabels=F8FAFC&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=9FB3CC" width="70%" alt="GitHub contribution streak"/>
 
 </div>
-
----
-
-## 🚀 Goals
-
-- Build a stronger foundation in AI, ML and Data Science
-- Sharpen problem-solving and algorithmic thinking
-- Develop solid software engineering fundamentals
-- Explore open-source technologies and collaboration
-- Understand system architecture and implementation
-- Improve technical communication and documentation
-- Keep a continuous learning mindset
-
-> *Understand the problem. Learn the fundamentals. Build with purpose. Improve continuously.*
 
 ---
 
